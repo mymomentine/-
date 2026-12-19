@@ -5,8 +5,9 @@ import mrpwImage from '../images/mrpw.png';
 import novelty from '../images/novelty.png';
 import pace from '../images/pace.png';
 import grace from '../images/grace.png';
-import { FaFilePdf, FaPaperclip, FaFileCode, FaCarrot, FaAward, FaDatabase, FaCode} from "react-icons/fa";
+import { FaFilePdf, FaPaperclip, FaFileCode, FaCarrot, FaAward, FaDatabase, FaCode, FaClock} from "react-icons/fa";
 import { Helmet } from 'react-helmet';
+import blv from '../images/blv.gif';
 
 const Publications = () => {
   const [isMerged, setIsMerged] = useState(false);
@@ -135,6 +136,104 @@ const Publications = () => {
       >
         Conference Proceedings
       </div>
+
+{/* C5 */}
+<div
+  className="container"
+  role="article"
+  aria-labelledby="blv-title"
+  style={{
+    marginBottom: '30px',
+    display: 'flex',
+    alignItems: 'flex-start'
+  }}
+>
+<img
+  src={blv}
+  alt="A cat labeled B sheltered under an umbrella while a cat labeled LV stands in the rain"
+  style={{
+    height: '120px',
+    width: 'auto',
+    borderRadius: '0px',
+    marginTop: '1vh'
+  }}
+/>
+
+  <div
+    style={{
+      fontSize: '16px',
+      color: '#7C7C7C',
+      lineHeight: '1.4',
+      marginTop: '1vh',
+      marginLeft: '10px',
+      textAlign: 'left'
+    }}
+  >
+    <div
+      id="blv-title"
+      role="heading"
+      aria-level="3"
+      style={{
+        marginBottom: '5px',
+        fontWeight: 'inherit'
+      }}
+    >
+      <strong>
+        Under the BLV Umbrella: How HCI Research Represents Blind and Low-vision Participants
+      </strong>
+    </div>
+
+    <div style={{ marginBottom: '5px' }}>
+      <span className="name">Yumeng Ma</span> and{' '}
+
+      <span className="tooltip">
+        <a
+          href="https://faculty.washington.edu/wobbrock/"
+          target="_self"
+          rel="noopener noreferrer"
+          style={{ textDecoration: 'none', fontSize: '16px' }}
+          className="author-link"
+        >
+          Jacob O. Wobbrock
+        </a>
+        <span className="tooltiptext" aria-hidden="true">
+          Professor of Information and, by courtesy, Computer Science & Engineering at the University of Washington
+        </span>
+      </span>
+    </div>
+
+    <div style={{ marginBottom: '5px' }}>
+      <span style={{ fontWeight: '500', color: '#676767' }}>
+        CHI 2027
+      </span>
+    </div>
+
+    <ul
+      className="links-visual"
+      role="list"
+      aria-label="Resources"
+    >
+      <li>
+<button
+  type="button"
+  disabled
+  className="bubble-link"
+  style={{
+    backgroundColor: '#F3F3F3',
+    color: '#707070',
+    border: 'none',
+    fontFamily: 'inherit',
+    fontSize: 'inherit',
+    cursor: 'default'
+  }}
+>
+coming soon <FaClock size={13} aria-hidden="true" style={{ verticalAlign: '-1px' }} />
+</button>
+      </li>
+    </ul>
+  </div>
+</div>
+      
 {/* C4 */}
 <div
   className="container"
@@ -287,7 +386,7 @@ const Publications = () => {
           className="coral-link bubble-link"
           aria-label="PDF for Prompt and Circumstance paper"
         >
-          preprint <FaFilePdf size={10} aria-hidden="true" />
+          pdf <FaFilePdf size={10} aria-hidden="true" />
         </a>
       </li>
 

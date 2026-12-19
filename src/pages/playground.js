@@ -207,7 +207,7 @@ const Playground = () => {
         </div>
       </div>
 
-      <div style={{
+      {/* <div style={{
         display: 'flex',
         flexDirection: 'column',
         alignItems: 'flex-start',
@@ -244,7 +244,7 @@ const Playground = () => {
           </div>
           <div style={{ marginBottom: '30px' }}></div>
         </div>
-      </div>
+      </div> */}
 
 
             <div

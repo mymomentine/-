@@ -293,10 +293,27 @@ const About = () => {
             >
               ACE Lab
             </a>
-            . I research the intersection of AI and accessibility. My current work
+            . My research is in human–AI interaction and accessibility.
+  
+             I’m interested in creating more accessible interactive experiences and questioning the assumptions behind the ways we study them.
+            
+                      <br />
+            <br />
+            {/* {/* Previously, I was a UX research intern at Amazon studying photosensitive media accessibility and a 3× research intern at Infosys exploring human–vehicle interaction.
+             */}
+My ongoing collaboration with <strong>Microsoft</strong> explores the
+accessibility of AI-generated code and more recently, how AI agents and human evaluators compare in identifying barriers on the web.
+<br />
+<br />
+Previously, I was a UX research intern at <strong>Amazon</strong>,
+studying interventions for bright and flashing media. I also interned at <strong>Infosys</strong>{" "}
+x3, first as a UX designer and twice as a research scientist
+working on adaptive in-car interactions.
+            
+            {/* I research the intersection of AI and accessibility. My current work
             in collaboration with <strong>Microsoft</strong> explores how large
             language models generate code and whether that code supports accessible
-            web experiences. I was also a UX research intern at <strong>Amazon</strong> this summer, developing and studying interventions for bright and flashing media that informed early product decisions. This fall, I’m returning to <strong>Infosys</strong> for the third time to study adaptive in-car interaction and how autonomous vehicles can learn from passengers over time.
+            web experiences. I was also a UX research intern at <strong>Amazon</strong> this summer, developing and studying interventions for bright and flashing media that informed early product decisions. This fall, I’m returning to <strong>Infosys</strong> for the third time to study adaptive in-car interaction and how autonomous vehicles can learn from passengers over time. */}
             <br />
             <br />
             I received my M.S. in computer science from{" "}
@@ -375,7 +392,7 @@ const About = () => {
               How can AI help make the web accessible at internet scale, and what interventions are needed to ensure its outputs and inspections reflect acces?
             </div>
 
-            <div style={{ marginBottom: "20px" }} />
+            {/* <div style={{ marginBottom: "20px" }} />
             <div
               style={{
                 backgroundColor: "#F3F3F3",
@@ -405,7 +422,7 @@ const About = () => {
                 Microsoft Ability Summit
               </a>
               {" "}discussing what it means to shift accessibility left in the age of AI-generated code.
-            </div>
+            </div> */}
 
             <div style={{ marginBottom: "20px" }} />
 

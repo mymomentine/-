@@ -237,7 +237,96 @@ const Chi2026 = () => {
           <br />
           I want future CHIs to feel less like that. Less safe. Less socially opaque. More alive. More willing to admit that AI is not only changing users, but also changing us. More willing to ask whether the way we produce research is still fit for the world we are studying.
         </div>
+
+        <div
+  style={{
+    fontSize: '16px',
+    fontWeight: '300',
+    color: '#7C7C7C',
+    lineHeight: '1.4',
+    marginTop: '30px',
+    marginBottom: '30px'
+  }}
+>
+  <span style={{ fontWeight: 'bold', fontSize: '20px' }}>
+    an update
+  </span>
+
+  <div style={{ marginBottom: '5px' }}></div>
+
+  {/* <div style={{ display: 'flex', alignItems: 'center', fontSize: '12px' }}>
+    <FaCalendarAlt size={12} color="#7C7C7C" />
+    <span style={{ marginLeft: '8px' }}>Dec 19 2026</span>
+  </div> */}
+
+  <div style={{ marginBottom: '20px' }}></div>
+
+  After writing this, my advisor reached out to both James Landay
+  and Ben Shneiderman to share my reflections. Here’s a snippet
+  from Ben’s response.
+
+  <blockquote
+    style={{
+      borderLeft: '2px solid #E1C0C5',
+      paddingLeft: '15px',
+      margin: '20px 0',
+      fontStyle: 'italic'
+    }}
+  >
+    I think the CHI community could do more to celebrate its current
+    and past heroes, a task which is left to the Wednesday evening
+    CHI Academy dinner, rather than the larger venues at the conference.
+    <br />
+    <br />
+    The dilemma is that the CHI conference is a large aircraft carrier
+    that is slow to turn and less than nimble, even though it is a
+    valuable and powerful force. Remember SIGCHI runs about 30 other
+    smaller conferences that are more likely to have personal experiences
+    and fresh ideas.
+  </blockquote>
+
+  Ben also suggested that I put together a list of ten CHI papers
+  that inspired me or represent the kind of work I would like to see
+  at CHI, perhaps starting with the{" "}
+  <a
+    href="https://dl.acm.org/doi/10.1145/3704804"
+    className="coral-link"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    100 most cited CHI papers
+  </a>.
+
+  <br />
+  <br />
+
+  And in his words,
+
+  <blockquote
+    style={{
+      borderLeft: '2px solid #E1C0C5',
+      paddingLeft: '15px',
+      margin: '20px 0',
+      fontStyle: 'italic'
+    }}
+  >
+    Ask not what CHI can do for you, ask what you can do for CHI.
+  </blockquote>
+
+An edited version of this post has since been published
+in the{" "}
+<a
+  href="https://dl.acm.org/doi/abs/10.1145/3845816.3845828"
+  className="coral-link"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  ACM Digital Library
+</a>.
+</div>
       </div>
+
+      
 
       <div
         style={{

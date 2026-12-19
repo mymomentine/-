@@ -185,23 +185,24 @@ const Citations = () => {
           <br />
           <br />
 
-          Getting published felt huge. Then I opened the paper again a little
-          later for the 10th time and started reading my own 20+ pages like...
-          wait. Was this good? Did I make a point? Or did I spend months building
-          an academic hallucination with references?
+          Finally a published paper. Then I opened the paper again a little
+          later for like the 10th time and started reading my own 20+ pages like...
+          wait. Was this good? Do I even make sense? Or did I spend months building
+          an academic hallucination with delusional references lumped together?
           <br />
           <br />
 
-          Meanwhile it&apos;s sitting in 17-view jail. 0 likes, 0 comments, 0
-          subscribers.
+          Meanwhile this sad manuscript is just sitting in low-view jail. 0 likes, 0 comments, 0
+          subscribers....collecting internet DUST. 
           <br />
           <br />
 
-          And then I start to spiral a little. Maybe it&apos;s not just the paper.
-          Maybe I&apos;m terrible at marketing myself.
+          Then I start to spiral a little. Maybe it&apos;s not just the paper.
+          Maybe I&apos;m terrible at marketing myself too.
           <br />
           <br />
 
+          It all comes down to this horifying realization that somehow I'll become homeless and broke after my PhD with nothing but a menace to society. 
           Is this why I keep getting passed over for jobs and the internships I
           dream about? How did doing research somehow turn into me waving my
           stubby-but-wanting-to-reach-the-stars arms at the world going please
